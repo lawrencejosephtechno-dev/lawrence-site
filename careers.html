@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Careers | Lawrence Joseph Techno Private Limited</title>
+<meta name="claude:search" content="Employee application form for Lawrence Joseph Techno Private Limited, an AI software company in Chennai. Undergraduate applicants fill in personal, education, skills and knowledge sections and a declaration.">
+<style>
+  :root {
+    --bg: #f5f6f8; --surface: #ffffff; --text: #1d2330; --muted: #5b6475;
+    --accent: #2456d6; --border: #d6dbe5; --error: #c0392b; --ok: #1e7b4b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #12151c; --surface: #1b2029; --text: #e7eaf0; --muted: #9aa3b5;
+      --accent: #7aa2ff; --border: #303746; --error: #ff7b6b; --ok: #6fd39a;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #12151c; --surface: #1b2029; --text: #e7eaf0; --muted: #9aa3b5;
+    --accent: #7aa2ff; --border: #303746; --error: #ff7b6b; --ok: #6fd39a;
+  }
+  :root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  *, *::before, *::after { box-sizing: inherit; }
+  html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.5; font-size: 16px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+  header.brand {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 20px; margin-bottom: 16px;
+  }
+  header.brand h1 { margin: 0 0 4px; font-size: 1.4rem; }
+  header.brand p { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 20px; margin-bottom: 16px;
+  }
+  .card h2 { margin: 0 0 4px; font-size: 1.1rem; }
+  .card .hint { margin: 0 0 16px; color: var(--muted); font-size: 0.9rem; }
+  .grid { display: grid; gap: 14px; grid-template-columns: 1fr; }
+  @media (min-width: 600px) { .grid.two { grid-template-columns: 1fr 1fr; } }
+  label { display: block; font-weight: 600; font-size: 0.92rem; margin-bottom: 4px; }
+  label .req { color: var(--error); }
+  input[type="text"], input[type="email"], input[type="tel"], input[type="date"],
+  input[type="number"], select, textarea {
+    width: 100%; padding: 10px 12px; font: inherit; color: var(--text);
+    background: var(--bg); border: 1px solid var(--border); border-radius: 8px;
+  }
+  textarea { min-height: 80px; resize: vertical; }
+  input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .choice { display: flex; gap: 8px; align-items: center; margin: 6px 0; font-weight: 400; }
+  .choice input { width: 18px; height: 18px; }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  legend { font-weight: 600; font-size: 0.92rem; margin-bottom: 6px; padding: 0; }
+  .err { color: var(--error); font-size: 0.85rem; min-height: 0; margin-top: 4px; display: none; }
+  .invalid input, .invalid select, .invalid textarea { border-color: var(--error); }
+  .invalid .err { display: block; }
+  .notice {
+    display: none; padding: 12px 14px; border-radius: 8px; margin-bottom: 16px;
+    border: 1px solid var(--error); color: var(--error); font-size: 0.92rem;
+  }
+  .notice.show { display: block; }
+  .quiz-q { margin-bottom: 14px; }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; justify-content: flex-end; }
+  button {
+    font: inherit; font-weight: 600; padding: 12px 22px; border-radius: 8px; cursor: pointer;
+    border: 1px solid var(--accent); background: var(--accent); color: #fff;
+  }
+  button.secondary { background: transparent; color: var(--accent); }
+  .success { display: none; text-align: center; padding: 32px 16px; }
+  .success.show { display: block; }
+  .success h2 { color: var(--ok); }
+  .summary { text-align: left; margin: 16px auto 0; max-width: 520px; font-size: 0.92rem; color: var(--muted); }
+  @media print {
+    .actions, .notice { display: none !important; }
+    body { background: #fff; color: #000; }
+    .card, header.brand { border: 1px solid #999; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p style="margin:0 0 12px"><a href="index.html" style="color:var(--accent);font-weight:600;text-decoration:none">&larr; Back to Lawrence Joseph Techno</a></p>
+
+  <header class="brand">
+    <h1>Lawrence Joseph Techno Private Limited</h1>
+    <p>Employee Application Form &middot; Royapuram, Chennai</p>
+  </header>
+
+  <div id="notice" class="notice" role="alert">Please fix the highlighted fields before submitting.</div>
+
+  <form id="appForm" novalidate>
+
+    <section class="card" id="sec-eligibility">
+      <h2>1. Eligibility</h2>
+      <p class="hint">Eligible candidates must have completed at least graduation and have computer science experience or knowledge, with or without coding.</p>
+      <fieldset class="field" data-name="eligibility">
+        <legend>Current education status <span class="req">*</span></legend>
+        <label class="choice"><input type="radio" name="education_status" value="Completed graduation (bachelor's degree)"> Completed graduation (bachelor's degree)</label>
+        <label class="choice"><input type="radio" name="education_status" value="Postgraduate degree"> Postgraduate degree</label>
+        <div class="err">Please select your education status.</div>
+      </fieldset>
+      <fieldset class="field" data-name="cs_background" style="margin-top:16px;">
+        <legend>Computer science background <span class="req">*</span></legend>
+        <label class="choice"><input type="radio" name="cs_background" value="Coding experience"> I have computer science knowledge with coding experience</label>
+        <label class="choice"><input type="radio" name="cs_background" value="Knowledge without coding"> I have computer science knowledge without coding</label>
+        <div class="err">Please select your computer science background.</div>
+      </fieldset>
+    </section>
+
+    <section class="card" id="sec-personal">
+      <h2>2. Personal details</h2>
+      <p class="hint">Fields marked * are required.</p>
+      <div class="grid two">
+        <div class="field">
+          <label for="full_name">Full name (as per certificates) <span class="req">*</span></label>
+          <input type="text" id="full_name" name="full_name" autocomplete="name">
+          <div class="err">Enter your full name.</div>
+        </div>
+        <div class="field">
+          <label for="dob">Date of birth <span class="req">*</span></label>
+          <input type="date" id="dob" name="dob">
+          <div class="err">Enter a valid date of birth.</div>
+        </div>
+        <div class="field">
+          <label for="gender">Gender</label>
+          <select id="gender" name="gender">
+            <option value="">Prefer not to say</option>
+            <option>Female</option>
+            <option>Male</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="nationality">Nationality</label>
+          <input type="text" id="nationality" name="nationality" value="Indian">
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="sec-contact">
+      <h2>3. Contact details</h2>
+      <div class="grid two">
+        <div class="field">
+          <label for="email">Email <span class="req">*</span></label>
+          <input type="email" id="email" name="email" autocomplete="email">
+          <div class="err">Enter a valid email address.</div>
+        </div>
+        <div class="field">
+          <label for="phone">Mobile number <span class="req">*</span></label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel">
+          <div class="err">Enter a 10-digit mobile number.</div>
+        </div>
+        <div class="field" style="grid-column: 1 / -1;">
+          <label for="address">Current address <span class="req">*</span></label>
+          <textarea id="address" name="address"></textarea>
+          <div class="err">Enter your current address.</div>
+        </div>
+        <div class="field">
+          <label for="city">City</label>
+          <input type="text" id="city" name="city" value="Chennai">
+        </div>
+        <div class="field">
+          <label for="pincode">PIN code</label>
+          <input type="text" id="pincode" name="pincode" inputmode="numeric" maxlength="6">
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="sec-education">
+      <h2>4. Education</h2>
+      <p class="hint">Enter your undergraduate details. Add a postgraduate entry only if you have one.</p>
+      <div class="grid two">
+        <div class="field">
+          <label for="degree">Degree / programme <span class="req">*</span></label>
+          <input type="text" id="degree" name="degree" placeholder="e.g. B.E. Computer Science">
+          <div class="err">Enter your degree.</div>
+        </div>
+        <div class="field">
+          <label for="university">College / university <span class="req">*</span></label>
+          <input type="text" id="university" name="university">
+          <div class="err">Enter your college or university.</div>
+        </div>
+        <div class="field">
+          <label for="grad_year">Year of graduation / expected <span class="req">*</span></label>
+          <input type="number" id="grad_year" name="grad_year" min="2000" max="2035" placeholder="2027">
+          <div class="err">Enter a valid year.</div>
+        </div>
+        <div class="field">
+          <label for="cgpa">CGPA / percentage</label>
+          <input type="text" id="cgpa" name="cgpa" placeholder="e.g. 8.2 or 78%">
+        </div>
+      </div>
+    </section>
+
+    <section class="card" id="sec-position">
+      <h2>5. Position and experience</h2>
+      <div class="grid two">
+        <div class="field">
+          <label for="position">Position applied for <span class="req">*</span></label>
+          <select id="position" name="position">
+            <option value="">Select a position</option>
+            <option>Software Developer Intern</option>
+            <option>AI / Machine Learning Intern</option>
+            <option>Web Development Intern</option>
+            <option>Data Analyst Intern</option>
+            <option>Quality Assurance Intern</option>
+            <option>Other</option>
+          </select>
+          <div class="err">Select a position.</div>
+        </div>
+        <div class="field">
+          <label for="available_from">Available to join from</label>
+          <input type="date" id="available_from" name="available_from">
+        </div>
+      </div>
+      <div class="field" style="margin-top:14px;">
+        <label for="skills">Technical skills <span class="req">*</span></label>
+        <textarea id="skills" name="skills" placeholder="Languages, tools, frameworks you know"></textarea>
+        <div class="err">List at least one skill.</div>
+      </div>
+      <div class="field" style="margin-top:14px;">
+        <label for="projects">Projects or prior work (optional)</label>
+        <textarea id="projects" name="projects"></textarea>
+      </div>
+      <div class="field" style="margin-top:14px;">
+        <label for="links">Portfolio / GitHub / LinkedIn (optional)</label>
+        <input type="text" id="links" name="links" placeholder="https://">
+      </div>
+    </section>
+
+    <section class="card" id="sec-knowledge">
+      <h2>6. Knowledge assessment</h2>
+      <p class="hint">Recruitment is based on knowledge and skills. Answer each question. Your answers are reviewed by our team.</p>
+      <div class="quiz-q field" data-name="q1">
+        <label for="q1">Q1. Which data structure gives first-in, first-out (FIFO) order?</label>
+        <select id="q1" name="q1">
+          <option value="">Choose an answer</option>
+          <option value="a">Stack</option>
+          <option value="b">Queue</option>
+          <option value="c">Tree</option>
+          <option value="d">Graph</option>
+        </select>
+        <div class="err">Please answer this question.</div>
+      </div>
+      <div class="quiz-q field" data-name="q2">
+        <label for="q2">Q2. What is the time complexity of binary search on a sorted array of n items?</label>
+        <select id="q2" name="q2">
+          <option value="">Choose an answer</option>
+          <option value="a">O(n)</option>
+          <option value="b">O(log n)</option>
+          <option value="c">O(n log n)</option>
+          <option value="d">O(1)</option>
+        </select>
+        <div class="err">Please answer this question.</div>
+      </div>
+      <div class="quiz-q field" data-name="q3">
+        <label for="q3">Q3. Which SQL clause is used to filter rows after grouping?</label>
+        <select id="q3" name="q3">
+          <option value="">Choose an answer</option>
+          <option value="a">WHERE</option>
+          <option value="b">HAVING</option>
+          <option value="c">ORDER BY</option>
+          <option value="d">GROUP WHERE</option>
+        </select>
+        <div class="err">Please answer this question.</div>
+      </div>
+      <div class="field">
+        <label for="q4">Q4. In two or three sentences, describe a problem you solved using code or data.</label>
+        <textarea id="q4" name="q4"></textarea>
+        <div class="err">Please write a short answer.</div>
+      </div>
+    </section>
+
+    <section class="card" id="sec-declaration">
+      <h2>7. Declaration</h2>
+      <label class="choice"><input type="checkbox" id="declare" name="declare"> I confirm that the information I have given is true and complete to the best of my knowledge. I understand that false information may lead to rejection or termination.</label>
+      <div class="err" id="declare-err">You must confirm the declaration.</div>
+      <div class="grid two" style="margin-top:14px;">
+        <div class="field">
+          <label for="signature">Signature (type full name) <span class="req">*</span></label>
+          <input type="text" id="signature" name="signature">
+          <div class="err">Type your full name as signature.</div>
+        </div>
+        <div class="field">
+          <label for="sign_date">Date</label>
+          <input type="date" id="sign_date" name="sign_date">
+        </div>
+      </div>
+    </section>
+
+    <div class="actions">
+      <button type="button" class="secondary" id="printBtn">Print / save as PDF</button>
+      <button type="submit" id="submitBtn">Submit application</button>
+    </div>
+  </form>
+
+  <section class="card success" id="success">
+    <h2>Application received</h2>
+    <p>Thank you for applying to Lawrence Joseph Techno Private Limited. Our team will review your knowledge assessment and contact you by email or phone.</p>
+    <div class="summary" id="summary"></div>
+  </section>
+
+</div>
+
+<script>
+(function () {
+  var form = document.getElementById('appForm');
+  var notice = document.getElementById('notice');
+
+  function setError(wrapper, bad) {
+    wrapper.classList.toggle('invalid', bad);
+  }
+
+  function val(name) {
+    var el = form.elements[name];
+    if (!el) return '';
+    if (el.type === 'radio') {
+      var checked = form.querySelector('input[name="' + name + '"]:checked');
+      return checked ? checked.value : '';
+    }
+    return (el.value || '').trim();
+  }
+
+  function validate() {
+    var ok = true;
+    var checks = [
+      { wrap: document.querySelector('[data-name="eligibility"]'), valid: !!val('education_status') },
+      { wrap: document.querySelector('[data-name="cs_background"]'), valid: !!val('cs_background') },
+      { wrap: document.getElementById('full_name').closest('.field'), valid: val('full_name').length > 1 },
+      { wrap: document.getElementById('dob').closest('.field'), valid: !!val('dob') },
+      { wrap: document.getElementById('email').closest('.field'), valid: /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val('email')) },
+      { wrap: document.getElementById('phone').closest('.field'), valid: /^[6-9]\d{9}$/.test(val('phone').replace(/\s|\+91/g, '')) },
+      { wrap: document.getElementById('address').closest('.field'), valid: val('address').length > 5 },
+      { wrap: document.getElementById('degree').closest('.field'), valid: val('degree').length > 1 },
+      { wrap: document.getElementById('university').closest('.field'), valid: val('university').length > 1 },
+      { wrap: document.getElementById('grad_year').closest('.field'), valid: /^20\d{2}$/.test(val('grad_year')) },
+      { wrap: document.getElementById('position').closest('.field'), valid: !!val('position') },
+      { wrap: document.getElementById('skills').closest('.field'), valid: val('skills').length > 1 },
+      { wrap: document.querySelector('[data-name="q1"]'), valid: !!val('q1') },
+      { wrap: document.querySelector('[data-name="q2"]'), valid: !!val('q2') },
+      { wrap: document.querySelector('[data-name="q3"]'), valid: !!val('q3') },
+      { wrap: document.getElementById('q4').closest('.field'), valid: val('q4').length > 10 },
+      { wrap: document.getElementById('signature').closest('.field'), valid: val('signature').length > 1 }
+    ];
+    checks.forEach(function (c) {
+      if (!c.wrap) return;
+      setError(c.wrap, !c.valid);
+      if (!c.valid) ok = false;
+    });
+    var declareOk = document.getElementById('declare').checked;
+    document.getElementById('declare-err').style.display = declareOk ? 'none' : 'block';
+    if (!declareOk) ok = false;
+
+
+    notice.classList.toggle('show', !ok);
+    if (!ok) {
+      var first = form.querySelector('.invalid');
+      if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+    return ok;
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (!validate()) return;
+    var fields = ['full_name', 'email', 'phone', 'position', 'degree', 'university', 'grad_year', 'signature'];
+    var lines = fields.map(function (f) {
+      return f.replace(/_/g, ' ') + ': ' + val(f);
+    });
+    lines.push('education status: ' + val('education_status'));
+    document.getElementById('summary').innerHTML = lines.map(function (l) {
+      var span = document.createElement('div');
+      span.textContent = l;
+      return span.outerHTML;
+    }).join('');
+    form.style.display = 'none';
+    document.getElementById('success').classList.add('show');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  document.getElementById('printBtn').addEventListener('click', function () {
+    window.print();
+  });
+})();
+</script>
+</body>
+</html>
